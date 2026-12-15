@@ -1,0 +1,9 @@
+{
+  "current_n": 32,
+  "volumes": [
+    {"n": 30, "title": "Foundations of Quantum Resonance", "description": "Nonperturbative formulations of quantum resonances and exact WKB analysis.", "papers": ["Morikawa:2025grx", "Morikawa:2025xjq"]},
+    {"n": 31, "title": "Spectral Structures and Black-Hole Applications", "description": "Continuum spectra, radial equations, exceptional points, and black-hole spectroscopy.", "papers": ["Morikawa:2025vvs", "Morikawa:2025ezl", "Morikawa:2025inx", "Ogawa:2026veu", "Ogawa:2026opj"]},
+    {"n": 32, "title": "Global Connection Problems and Resonance Phenomenology", "description": "Scattering and sourced response, connections across physical systems, tunneling, and Kerr spectroscopy.", "papers": ["Morikawa:2026fzn", "Morikawa:2026nzp", "3210307", "Ogawa:2026cgq"]}
+  ],
+  "fallbacks": {"Ogawa:2026opj": {"journal": "Eur. Phys. J. C", "doi": "10.1140/epjc/s10052-026-16666-0"}}
+}
